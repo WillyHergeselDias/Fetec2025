@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FETEC 2025 — Etec Darcy Pereira de Moraes</title>
+
+  <!-- Fonte (padrão web) -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="FETEC 2025 — Etec Darcy Pereira de Moraes">FETEC 2025</a>
+
+      <nav class="main-nav" role="navigation" aria-label="Menu principal">
+        <ul>
+          <li><a href="#cursos" class="nav-link">Cursos</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#vestibulinho" class="nav-link">Vestibulinho 2025</a></li>
+        </ul>
+      </nav>
+
+      <button id="inscreverBtn" class="btn btn-primary" aria-haspopup="false">Inscrever-se</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Banner -->
+     <img id="banner-fetec" src="Etec.png" alt="Banner de FETEC 2025 da Darcy Pereira de Moraes" width="100%" height="800px">
+    <section class="banner" aria-label="Banner principal">
+      <div class="container banner-inner">
+        <div class="banner-placeholder" role="img" aria-label="Banner FETEC 2025 — placeholder">
+          <h1>FETEC 2025 — Etec Darcy Pereira de Moraes</h1>
+          <p>Venha conhecer nossos cursos e participar do Vestibulinho 2025!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa (PDF interativo) -->
+    <section id="mapa" class="container section" aria-labelledby="mapa-title">
+      <h2 id="mapa-title">Mapa da FETEC (PDF interativo)</h2>
+
+      <div class="pdf-controls" role="toolbar" aria-label="Controles do mapa">
+        <button id="pdfZoomOut" class="btn">−</button>
+        <button id="pdfZoomIn" class="btn">+</button>
+      </div>
+
+      <div class="pdf-wrap" aria-hidden="false">
+        <!-- Use o nome exato do arquivo PDF aqui -->
+        <iframe id="pdfFrame" src="MAPA FETEC 2025.pdf" title="Mapa FETEC 2025" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <p class="muted">Use os botões acima para aproximar/afastar ou abra em nova aba para ver o PDF no visualizador do navegador.</p>
+    </section>
+
+    <!-- Cursos -->
+    <section id="cursos" class="container section" aria-labelledby="cursos-title">
+      <h2 id="cursos-title">Cursos Oferecidos</h2>
+
+      <div class="courses-grid">
+        <div class="course-block" aria-labelledby="ensino-title">
+          <h1 id="ensino-title">ENSINO MÉDIO COM HABILITAÇÃO TÉCNICA</h1>
+          <ul>
+            <li>M-TEC MARKETING</li>
+            <li>M-TEC ADMINISTRAÇÃO – PI</li>
+            <li>M-TEC RECURSOS HUMANOS</li>
+            <li>M-TEC SERVIÇOS JURÍDICOS</li>
+            <li>M-TEC INFORMÁTICA PARA INTERNET</li>
+            <li>M-TEC SEGURANÇA DO TRABALHO</li>
+            <li>M-TEC COMÉRCIO EXTERIOR</li>
+          </ul>
+        </div>
+
+        <div class="course-block" aria-labelledby="tecnicos-title">
+          <h1 id="tecnicos-title">CURSOS TÉCNICOS</h1>
+          <ul>
+            <li>TÉCNICO EM ADMINISTRAÇÃO</li>
+            <li>TÉCNICO EM RECURSOS HUMANOS</li>
+            <li>TÉCNICO EM ENFERMAGEM</li>
+            <li>TÉCNICO EM SEGURANÇA DO TRABALHO</li>
+            <li>TÉCNICO EM MARKETING</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vestibulinho -->
+    <section id="vestibulinho" class="container section" aria-labelledby="vestibulinho-title">
+       <button id="vestibulinho-redirect" onclick="window.open('https://vestibulinho.etec.sp.gov.br/home/')">Inscreva-se</button>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="container section" aria-labelledby="sobre-title">
+      <h2 id="sobre-title">Sobre</h2>
+      <p class="placeholder">
+        A FETEC é um evento anual organizado pela ETEC Darcy Pereira de Moraes, que tem como objetivo promover o 
+        conhecimento e a inovação tecnológica entre os alunos e a comunidade local. Durante a feira, os estudantes 
+        apresentam projetos nas áreas de tecnologia, ciências e empreendedorismo, destacando soluções criativas para 
+        problemas do cotidiano. Além das exposições, a FETEC oferece palestras, workshops e atividades interativas que 
+        conectam os participantes com as mais recentes tendências do mercado, incentivando o desenvolvimento de 
+        habilidades práticas e colaborativas.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Etec Darcy Pereira de Moraes — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

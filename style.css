@@ -1,0 +1,222 @@
+:root{
+    --bg:#f7fbfb;
+    --surface:#ffffff;
+    --brand:#0b3d66;       /* azul escuro para cabeçalho/ênfase */
+    --accent:#0AA39A;      /* verde-azulado de destaque (acessível) */
+    --muted:#6b7280;
+    --text:#0b1720;
+    --radius:12px;
+    --container:1100px;
+    --gap:1.25rem;
+    font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  
+  /* Reset simples */
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    background:linear-gradient(180deg, var(--bg), #eef7f6 60%);
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.45;
+    font-size:16px;
+  }
+  
+  /* Container */
+  .container{
+    max-width:var(--container);
+    margin:0 auto;
+    padding:1rem;
+  }
+  
+  /* Header */
+  .site-header{
+    background:var(--brand);
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:30;
+    box-shadow:0 6px 18px rgba(11,29,45,0.12);
+    border-bottom-left-radius:0;
+    border-bottom-right-radius:0;
+  }
+  .header-inner{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:var(--gap);
+    padding:0.85rem 1rem;
+  }
+  .logo{
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    font-size:1.125rem;
+    letter-spacing:0.4px;
+  }
+  
+  /* Nav */
+  .main-nav ul{
+    display:flex;
+    gap:0.5rem;
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .main-nav a{
+    color:rgba(255,255,255,0.95);
+    text-decoration:none;
+    padding:0.5rem 0.8rem;
+    border-radius:8px;
+    font-weight:600;
+  }
+  .main-nav a:focus,
+  .main-nav a:hover{
+    background:rgba(255,255,255,0.08);
+    outline:2px solid rgba(255,255,255,0.06);
+  }
+  
+  /* Buttons */
+  .btn{
+    border:0;
+    background:transparent;
+    padding:0.5rem 0.8rem;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+  }
+  .btn:focus{outline:3px solid rgba(10,163,154,0.18)}
+  .btn-primary{
+    background:var(--accent);
+    color:white;
+    box-shadow:0 6px 14px rgba(10,163,154,0.16);
+  }
+  
+  /* Banner */
+  .banner{
+    padding:2.25rem 0;
+  }
+  .banner-inner{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+  }
+  .banner-placeholder{
+    background:linear-gradient(180deg, rgba(10,163,154,0.06), rgba(11,61,102,0.03));
+    border-radius:14px;
+    padding:2rem;
+    width:100%;
+    max-width:980px;
+    border:1px solid rgba(11,61,102,0.06);
+  }
+  .banner-placeholder h1{
+    margin:0 0 0.5rem 0;
+    font-size:clamp(1.4rem, 2.5vw, 2rem);
+    color:var(--brand);
+  }
+  .banner-placeholder p{margin:0;color:var(--muted)}
+  
+  
+  /* Sections */
+  .section{
+    padding:1.5rem 0;
+    margin-top:0.5rem;
+  }
+  .section h2{
+    margin:0 0 0.75rem 0;
+    color:var(--brand);
+  }
+  
+  /* Courses grid */
+  .courses-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+    gap:1rem;
+  }
+  .course-block{
+    background:var(--surface);
+    border-radius:12px;
+    padding:1rem;
+    box-shadow:0 6px 18px rgba(11,29,45,0.04);
+  }
+  .course-block h1{
+    font-size:1rem;
+    margin:0 0 0.5rem 0;
+    color:var(--brand);
+    font-weight:700;
+  }
+  .course-block ul{
+    margin:0;
+    padding:0 1rem;
+  }
+  .course-block li{
+    margin:0.35rem 0;
+  }
+  
+  /* PDF area */
+  .pdf-controls{
+    display:flex;
+    gap:0.5rem;
+    margin-bottom:0.6rem;
+  }
+  .pdf-wrap{
+    background:var(--surface);
+    border-radius:10px;
+    padding:0.5rem;
+    box-shadow:0 8px 22px rgba(11,29,45,0.06);
+    overflow:hidden;
+  }
+  .pdf-wrap iframe{
+    width:100%;
+    height:640px;
+    border:0;
+    transform-origin:top center;
+    transition:transform 180ms ease;
+    display:block;
+  }
+  
+  /* Footer */
+  .site-footer{
+    padding:1rem 0;
+    margin-top:2rem;
+    color:var(--muted);
+    text-align:center;
+  }
+
+  #vestibulinho-redirect {
+    display: block;
+    margin: 1.5rem auto;
+    padding: 0.8rem 1.6rem;
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(10, 163, 154, 0.16);
+    transition: background 0.2s ease, transform 0.15s ease;
+  }
+  
+  #vestibulinho-redirect:hover,
+  #vestibulinho-redirect:focus {
+    background: #089085;
+    transform: translateY(-2px);
+    outline: none;
+  }
+
+  #banner-fetec{
+    border-radius: 75px;
+  }
+  
+  /* Responsive tweaks */
+  @media (max-width:720px){
+    .header-inner{flex-direction:row; gap:0.5rem}
+    .main-nav ul{display:none} /* simplificar nav em mobile - para projeto real adicionar menu hamburguer */
+    .banner-placeholder{padding:1.25rem}
+    .pdf-wrap iframe{height:520px}
+  }
+  
